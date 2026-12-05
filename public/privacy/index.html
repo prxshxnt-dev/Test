@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Swarr</title>
+<meta name="description" content="What Swarr stores on your device, what leaves it, and who receives it.">
+<meta name="theme-color" content="#ff4a1c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+:root{--orange:#ff4a1c;--ink:#0a0806;--warm:#faf6ef;--muted:#6d655b;--line:#e5ddcf}
+*{box-sizing:border-box}body{margin:0;background:var(--warm);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--ink);padding:14px 20px}header a{color:var(--warm);font-weight:800;font-size:1.25rem;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+header svg{width:30px;height:30px;border-radius:8px}
+main{max-width:760px;margin:0 auto;padding:44px 20px 80px}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:0 0 6px}h2{margin:2.2em 0 .4em;font-size:1.35rem;border-top:3px solid var(--orange);padding-top:.7em}
+.updated{color:var(--muted);margin:0 0 1.5em}.lead{font-size:1.15rem}
+ul{padding-left:1.2em}li{margin:.35em 0}a{color:#c2380f}code{background:rgba(10,8,6,.08);padding:1px 6px;border-radius:6px}
+footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><a href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#ff4a1c"/><path d="M8 21c2-9 4 5 6-1s4 7 10-3" fill="none" stroke="#0a0806" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Swarr</a></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: 27 November 2026</p>
+<p class="lead">Swarr is a music player that runs on your phone. It has no Swarr account, and the developer does not run a server that receives your listening, searches or library. Some things do leave your device, and this page lists all of them.</p>
+
+<h2>What stays on your device</h2>
+<p>Your library, playlists, downloads, settings, listening history, statistics and caches are stored on your device. Uninstalling Swarr or clearing its data in Android settings removes them.</p>
+
+<h2>What the app sends over the internet</h2>
+<ul>
+<li><strong>YouTube Music (Google).</strong> To search, stream and show song information, Swarr talks to YouTube Music. If you choose to sign in, you do so on Google’s own sign-in page inside the app, and Swarr keeps the resulting session on your device to access your YouTube Music library for you.</li>
+<li><strong>Lyrics providers.</strong> To find lyrics, the song title, artist and length are sent to third-party lyrics services.</li>
+<li><strong>Music recognition.</strong> If you use it, the microphone records a short clip that is sent, as an audio fingerprint, to a music recognition service.</li>
+<li><strong>Features you switch on.</strong> Last.fm, Discord activity, Spotify playlist import and AI lyrics translation send only what the feature needs to those services, and only after you set them up.</li>
+<li><strong>Listen Together, animated covers and share links.</strong> These use services operated by the original Echo Music project (the project Swarr is based on). Room codes, usernames and playback state (Listen Together) or song identifiers (covers, share links) are sent to them.</li>
+<li><strong>Updates.</strong> Swarr checks the GitHub Releases of its repository for new versions. GitHub receives your IP address and standard request data. Downloading an update fetches the APK from GitHub.</li>
+</ul>
+
+<h2>Crash reports and usage statistics</h2>
+<p>The current build of Swarr still contains Google Firebase Analytics and Crashlytics, inherited from Echo Music and configured with that project’s Firebase settings. They can send crash reports and basic usage and device information (for example device model, Android version, app version, a random app-instance ID and, where Android allows it, the advertising ID) to Google. This data goes to Google under the original project’s Firebase settings, not to an account operated by the Swarr developer. Swarr contains no advertising.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Internet</strong> — streaming, lyrics, updates.</li>
+<li><strong>Notifications and foreground services</strong> — playback controls, downloads and recognition while the app is in the background.</li>
+<li><strong>Audio / media files</strong> — to play music stored on your device.</li>
+<li><strong>Microphone</strong> — only for music recognition, only when you start it.</li>
+<li><strong>Bluetooth and nearby devices</strong> — headphones, speakers and casting.</li>
+<li><strong>Location</strong> — declared for nearby-device discovery on some Android versions. Swarr does not collect or send your location.</li>
+<li><strong>Install unknown apps</strong> — only so you can install an update you have downloaded; Android always asks you to confirm.</li>
+</ul>
+
+<h2>Your choices</h2>
+<p>You can turn off integrations in Settings, sign out of YouTube, deny permissions in Android settings, or uninstall the app. Because the developer holds no account data about you, there is nothing to export or delete on a Swarr server.</p>
+
+<h2>Children</h2>
+<p>Swarr is a general-audience music player and is not directed at children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date above changes with it.</p>
+
+<h2>Contact</h2>
+<p>Questions or concerns: open an issue at <a href="https://github.com/prxshxnt-dev/Swarr-v1.4.2/issues">github.com/prxshxnt-dev/Swarr-v1.4.2</a> or reach the developer, Prashant, via <a href="https://prxsnt.vercel.app">prxsnt.vercel.app</a>.</p>
+</main>
+<footer>Swarr is free software (GPL-3.0), based on Echo Music. Not affiliated with YouTube, Google or Spotify. · <a href="/">Back to Swarr</a></footer>
+</body>
+</html>
